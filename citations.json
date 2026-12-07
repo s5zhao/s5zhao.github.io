@@ -1,6 +1,6 @@
 {
   "profile_url": "https://scholar.google.com/citations?user=amGtFUIAAAAJ&hl=en",
-  "updated_at": "2026-11-30T01:59:23.060911+00:00",
+  "updated_at": "2026-12-07T01:55:12.813357+00:00",
   "papers": [
     {
       "title": "An Adaptability Analysis Method Based on the Quantification of Terrain Matching Performance.",
@@ -25,21 +25,21 @@
     },
     {
       "title": "Gravity Matching Algorithm Based on Backtracking for Small Range Adaptation Area.",
-      "citations": 20,
+      "citations": 21,
       "scholar_title": "Gravity matching algorithm based on backtracking for small range adaptation area",
       "match_score": 1.0,
       "status": "matched"
     },
     {
       "title": "An Improved Particle Filter Based on Gravity Measurement Feature in Gravity-Aided Inertial Navigation System.",
-      "citations": 37,
+      "citations": 39,
       "scholar_title": "An improved particle filter based on gravity measurement feature in gravity-aided inertial navigation system",
       "match_score": 1.0,
       "status": "matched"
     },
     {
       "title": "Gravity Matching Algorithm Based on Correlation Filter.",
-      "citations": 13,
+      "citations": 14,
       "scholar_title": "Gravity matching algorithm based on correlation filter",
       "match_score": 1.0,
       "status": "matched"
